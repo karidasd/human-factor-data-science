@@ -15,8 +15,13 @@ Data is objective, but humans are not. This repository explores the intersection
 * **`notebooks/`**:
   * `01_Cognitive_Bias_in_Data_Collection.ipynb`: An Exploratory Data Analysis (EDA) notebook proving how Confirmation Bias hides Ageism and Sexism in a dataset.
   * `02_Algorithmic_Fairness_and_Disparate_Impact.ipynb`: Training an ML model on biased data and using Disparate Impact metrics to reveal its ethical failures.
+  * `03_The_Bias_Correction_Fairlearn.ipynb`: Using Microsoft's `Fairlearn` on the Adult Census Dataset to algorithmically mitigate demographic parity differences.
+  * `04_Data_Labeler_Disagreement.ipynb`: Computing Cohen's and Fleiss' Kappa on annotator logs to show how human disagreement ruins Ground Truth.
+  * `05_Overfitting_To_Human_Intuition.ipynb`: A P-Hacking (Data Snooping) simulation demonstrating how a Data Scientist forces a model to confirm the CEO's false gut-feeling.
 * **`data/`**:
   * `hr_hiring_simulated.csv`: A synthetic dataset built to contain hidden cognitive biases.
+  * `labeler_annotations.csv`: Synthetic logs of 3 human annotators (A, B, C) grading text toxicity.
+  * `sales_p_hacking.csv`: A seasonal sales dataset with zero relation to ad spend, built to trap data scientists into P-Hacking.
 
 ## 🚀 Quick Start
 
