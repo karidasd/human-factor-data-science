@@ -1,4 +1,4 @@
-![DarkAIs Banner](darkais_banner.png)
+![Human Factor Banner](human_factor_banner.png)
 
 # 📚 Awesome Human Factor in Data Science
 
