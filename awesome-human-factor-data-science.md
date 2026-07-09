@@ -1,3 +1,5 @@
+![DarkAIs Banner](darkais_banner.png)
+
 # 📚 Awesome Human Factor in Data Science
 
 A curated list of resources, case studies, and guidelines exploring the intersection of Cognitive Biases, Human-AI Interaction, and Algorithmic Fairness in Data Science.
@@ -31,13 +33,13 @@ Data is objective; humans are not. These are the most common cognitive traps tha
 ## 💥 Case Studies: Mathematical Perfection, Human Failure
 Real-world examples where the math was correct, but the human factor caused catastrophic failures.
 
-* **IBM Watson for Oncology**
+* **[IBM Watson for Oncology's Failure](https://www.statnews.com/2018/07/25/ibm-watson-recommended-unsafe-and-incorrect-cancer-treatments/)**
   * *What Happened:* IBM's supercomputer was trained to recommend cancer treatments. It was mathematically brilliant but failed in hospitals globally.
   * *The Human Factor:* It was trained primarily on hypothetical patient cases created by doctors at a single hospital (Memorial Sloan Kettering), rather than real-world, diverse patient data. It encoded the *preferences* of those specific doctors, not universal medical truth. When deployed in Asia, its recommendations conflicted with local clinical guidelines and drug availability.
-* **Zillow's iBuying Collapse (Zestimate)**
+* **[Zillow's iBuying Collapse (Zestimate)](https://www.wsj.com/articles/zillow-relied-on-algorithms-to-buy-houses-it-cost-the-company-dearly-11636632000)**
   * *What Happened:* Zillow lost hundreds of millions and shut down its home-flipping business because its pricing algorithm was inaccurate in a volatile market.
   * *The Human Factor:* Automation Bias. Executives trusted the algorithm blindly, overriding human intuition that the market was overheating. The model couldn't account for the "Black Swan" human behaviors during the pandemic.
-* **Amazon's Sexist Recruiting Algorithm**
+* **[Amazon's Sexist Recruiting Algorithm](https://www.reuters.com/article/us-amazon-com-jobs-automation-insight-idUSKCN1MK08G/)**
   * *What Happened:* Amazon built an AI tool to review resumes. It ended up penalizing resumes that included the word "women's" (e.g., "Women's Chess Club Captain").
   * *The Human Factor:* The model was trained on 10 years of historical resumes submitted to Amazon. Because tech is historically male-dominated, the algorithm learned that "male" features correlated with success. It was mathematically sound based on historical data, but ethically broken.
 
