@@ -1,3 +1,5 @@
+![Human Factor Banner](human_factor_banner.png)
+
 # 🧪 Human Factor in Data Science
 
 ![Human Factor in AI](https://img.shields.io/badge/Focus-AI_Ethics-blueviolet?style=for-the-badge)
@@ -5,7 +7,7 @@
 
 Welcome to the **Human Factor in Data Science** repository. 
 
-Data is objective, but humans are not. This repository explores the intersection of Cognitive Biases, Algorithmic Fairness, and Human-AI Interaction. It contains interactive Jupyter Notebooks that simulate how human prejudice leaks into Machine Learning models, and a curated Awesome List of resources.
+Data is objective, but humans are not. This repository explores the intersection of Cognitive Biases, Algorithmic Fairness, and Human-AI Interaction. It contains interactive Jupyter Notebooks that simulate how human prejudice leaks into Machine Learning models, alongside a curated Awesome List of resources.
 
 ---
 
